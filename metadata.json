@@ -1,0 +1,6 @@
+{
+  "name": "PackRight",
+  "description": "Original mobile-first archive manager and virtual file browser for ZIP, 7z, TAR, GZ, and RAR archives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
